@@ -17,8 +17,7 @@ Working Principle
 The Arduino UNO controls the LEDs according to a programmed time sequence. The LEDs indicate the passing of time, similar to a traditional sand hourglass.
 
 Project Video
-
-Coming Soon!
+https://youtube.com/shorts/XgH-r6xjaig?si=KfwX2StzT-aSUuFd
 
 Applications
 
